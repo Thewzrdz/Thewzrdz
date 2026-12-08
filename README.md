@@ -18,7 +18,9 @@ I work on incident response, security compliance (CMMC, NIST 800-171) and small 
 
 | Project | What it is | What it shows |
 |---|---|---|
-| [Thewizrdz-pq-aegis](https://github.com/Thewzrdz/Thewizrdz-pq-aegis) | A Go command line tool that checks whether a TLS or SSH endpoint is ready for post-quantum cryptography. | Go, TLS and SSH protocol work, tests and CI on Linux and Windows, signed commits. |
+| [detection-rules](https://github.com/Thewzrdz/detection-rules) | 14 Sigma rules for Microsoft 365, Windows and Linux web servers, mapped to MITRE ATT&CK, each tested against a matching and a non-matching log. | Detection writing, ATT&CK mapping, log analysis, KQL, CI. |
+| [Thewizrdz-pq-aegis](https://github.com/Thewzrdz/Thewizrdz-pq-aegis) | A Go command line tool that checks whether a TLS or SSH endpoint is ready for post-quantum cryptography and scans a folder for quantum-vulnerable cryptography. | Go, TLS and SSH protocol work, tests and CI on Linux and Windows, signed commits. |
+| [wordpress-malware-incident-response](https://github.com/Thewzrdz/wordpress-malware-incident-response) | The runbook I wrote after cleaning a compromised WordPress site whose malware kept reinstalling itself. | Incident response, persistence hunting, hardening, documentation. |
 | [never-twice-lite](https://github.com/Thewzrdz/never-twice-lite) | A wrapper that keeps an append-only lessons file for scheduled AI agent runs and checks the file was only appended to. | Bash and PowerShell scripting, automation with integrity checks. |
 | [fortifisecure-docs](https://github.com/Thewzrdz/fortifisecure-docs) | User guide and demo for [FortifiSecure](https://fortifisecure.com), a free console that checks an IP, domain, URL or file hash against VirusTotal, urlscan and AbuseIPDB. | Threat intelligence triage, technical writing. |
 

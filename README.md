@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/thewizrdz-hat-block.svg" alt="Thewizrdz logo drawn as terminal character art: a wizard hat with sparkles above THEWIZRDZ.IO in block letters" width="640">
+</p>
+
 # Eugenio Sebastian Perez
 
 Cybersecurity analyst in San Diego, CA. I go by Sebastian.
